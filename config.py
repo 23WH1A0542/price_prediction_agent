@@ -1,0 +1,1 @@
+SERP_API_KEY = "5e5b0ab559b474f6c95acab2313ab90fbae4c48ee8dce7ffd0d979f1a7d3db1d"
